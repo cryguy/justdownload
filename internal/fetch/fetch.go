@@ -120,14 +120,21 @@ func (o Options) withDefaults() Options {
 	return o
 }
 
-var defaultClient = sync.OnceValue(func() *http.Client {
+var defaultClient = sync.OnceValue(newDefaultClient)
+
+func newDefaultClient() *http.Client {
 	t := http.DefaultTransport.(*http.Transport).Clone()
 	var p http.Protocols
 	p.SetHTTP1(true)
 	t.Protocols = &p
+	// Once DefaultTransport has sent a request, its TLS config offers "h2"
+	// and a clone copies that: the CDN then picks HTTP/2 and closes the
+	// connection on our HTTP/1.1 request. A nil config offers only what
+	// Protocols allows.
+	t.TLSClientConfig = nil
 	t.MaxIdleConnsPerHost = 2 * defaultConnections
 	return &http.Client{Transport: t}
-})
+}
 
 // Download returns nil when File.Path holds the whole file, its digest
 // checked, and the state file is gone. Every handle on File.Path is closed
