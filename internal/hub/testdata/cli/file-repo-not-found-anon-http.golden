@@ -1,0 +1,4 @@
+Client error '401 Unauthorized' for url '{{ENDPOINT}}/nobody/nothing/resolve/main/config.json' (Request ID: fakehub-request)
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+
+Invalid username or password.
