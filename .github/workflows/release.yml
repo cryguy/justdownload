@@ -22,6 +22,6 @@ jobs:
           check-latest: true
           cache: false
       - run: scripts/build.sh "$GITHUB_REF_NAME"
-      - run: gh release create "$GITHUB_REF_NAME" dist/justdownload-hf-* dist/SHA256SUMS --verify-tag --generate-notes
+      - run: gh release create "$GITHUB_REF_NAME" dist/justdownload-* dist/SHA256SUMS --verify-tag --generate-notes
         env:
           GH_TOKEN: ${{ github.token }}

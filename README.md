@@ -1,15 +1,14 @@
-# justdownload-hf 🔁
+# justdownload 🔁
 
 Hugging Face downloads that don't start over.
 
-I got tired of model downloads from Hugging Face dying halfway and not picking
-up properly where they stopped. The official downloader seems tuned for
-datacenter links: lots of parallel connections, built for a pipe that never
-blips. On a normal home connection, one small hiccup costs way more than it
-should. 😩
+I got tired of model downloads from Hugging Face dying halfway and starting
+over from zero. The official downloader seems tuned for datacenter links,
+where the pipe never blips. On a normal connection, one small hiccup throws
+away gigabytes. 😩
 
-justdownload-hf keeps every byte it already got, and it's built for the
-network you actually have.
+justdownload keeps every byte it already got, and picks up right where it
+stopped.
 
 🚧 **Early days.** There's nothing to download with yet.
 
