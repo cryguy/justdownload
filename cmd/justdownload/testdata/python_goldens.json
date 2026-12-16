@@ -1,0 +1,2774 @@
+{
+"fnmatch": [
+{
+"pattern": "*.json",
+"path": "config.json",
+"match": true
+},
+{
+"pattern": "*.json",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "*.json",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "*.json",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "*.json",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "?",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "*.json",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "a/*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "a/*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "a/*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "a/*",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "data/x.parquet",
+"match": true
+},
+{
+"pattern": "data/",
+"path": "data/sub/y.parquet",
+"match": true
+},
+{
+"pattern": "data/",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "?",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "data/",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "data/x.parquet",
+"match": true
+},
+{
+"pattern": "data/**",
+"path": "data/sub/y.parquet",
+"match": true
+},
+{
+"pattern": "data/**",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "?",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "data/**",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "*",
+"path": "config.json",
+"match": true
+},
+{
+"pattern": "*",
+"path": "model.safetensors",
+"match": true
+},
+{
+"pattern": "*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "*",
+"path": "data/x.parquet",
+"match": true
+},
+{
+"pattern": "*",
+"path": "data/sub/y.parquet",
+"match": true
+},
+{
+"pattern": "*",
+"path": ".hidden",
+"match": true
+},
+{
+"pattern": "*",
+"path": "README.md",
+"match": true
+},
+{
+"pattern": "*",
+"path": "tok[1].txt",
+"match": true
+},
+{
+"pattern": "*",
+"path": "weird*name",
+"match": true
+},
+{
+"pattern": "*",
+"path": "x-y.bin",
+"match": true
+},
+{
+"pattern": "*",
+"path": "café.txt",
+"match": true
+},
+{
+"pattern": "*",
+"path": "art/one.png",
+"match": true
+},
+{
+"pattern": "*",
+"path": "art2/two.png",
+"match": true
+},
+{
+"pattern": "*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "*",
+"path": "Q.JSON",
+"match": true
+},
+{
+"pattern": "*",
+"path": "?",
+"match": true
+},
+{
+"pattern": "*",
+"path": "]x",
+"match": true
+},
+{
+"pattern": "*",
+"path": "-a",
+"match": true
+},
+{
+"pattern": "*",
+"path": "a.b.c",
+"match": true
+},
+{
+"pattern": "?",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "?",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "?",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "?",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "?",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "?",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "?",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "?",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "?",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "?",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "?",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "?",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "?",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "?",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "?",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "?",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "?",
+"path": "?",
+"match": true
+},
+{
+"pattern": "?",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "?",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "?",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "config.json",
+"match": true
+},
+{
+"pattern": "[a-c]*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "[a-c]*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "[a-c]*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "café.txt",
+"match": true
+},
+{
+"pattern": "[a-c]*",
+"path": "art/one.png",
+"match": true
+},
+{
+"pattern": "[a-c]*",
+"path": "art2/two.png",
+"match": true
+},
+{
+"pattern": "[a-c]*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "[a-c]*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "[a-c]*",
+"path": "a.b.c",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "config.json",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "model.safetensors",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "[!a]*",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "[!a]*",
+"path": "data/x.parquet",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "data/sub/y.parquet",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": ".hidden",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "README.md",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "tok[1].txt",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "weird*name",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "x-y.bin",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "café.txt",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "[!a]*",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "[!a]*",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "[!a]*",
+"path": "Q.JSON",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "?",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "]x",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "-a",
+"match": true
+},
+{
+"pattern": "[!a]*",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "x-y.bin",
+"match": true
+},
+{
+"pattern": "[]x]*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "]x",
+"match": true
+},
+{
+"pattern": "[]x]*",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "[]x]*",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "[!]]*",
+"path": "config.json",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "model.safetensors",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "data/x.parquet",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "data/sub/y.parquet",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": ".hidden",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "README.md",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "tok[1].txt",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "weird*name",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "x-y.bin",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "café.txt",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "art/one.png",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "art2/two.png",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "Q.JSON",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "?",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "[!]]*",
+"path": "-a",
+"match": true
+},
+{
+"pattern": "[!]]*",
+"path": "a.b.c",
+"match": true
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "config.json",
+"match": true
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "Q.JSON",
+"match": true
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "?",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "*.[jJ][sS][oO][nN]",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "?",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "tok[1].txt",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "tok[1].txt",
+"match": true
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "?",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "tok[[]1].txt",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "*[",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "?",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "*[",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "[z-a]*",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "[a-]*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "[a-]*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "art/one.png",
+"match": true
+},
+{
+"pattern": "[a-]*",
+"path": "art2/two.png",
+"match": true
+},
+{
+"pattern": "[a-]*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "[a-]*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "[a-]*",
+"path": "-a",
+"match": true
+},
+{
+"pattern": "[a-]*",
+"path": "a.b.c",
+"match": true
+},
+{
+"pattern": "a\\*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "a\\*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "a\\*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "a\\*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "a\\*",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "art/",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "art/one.png",
+"match": true
+},
+{
+"pattern": "art/",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "?",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "art/",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "art",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "art",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "art",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "art",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "art",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "art",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "art",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "art",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "art",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "art",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "art",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "art",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "art",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "art",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "art",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "art",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "art",
+"path": "?",
+"match": false
+},
+{
+"pattern": "art",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "art",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "art",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "data/x.parquet",
+"match": true
+},
+{
+"pattern": "**/*.parquet",
+"path": "data/sub/y.parquet",
+"match": true
+},
+{
+"pattern": "**/*.parquet",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "?",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "**/*.parquet",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "?",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "*.PARQUET",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "[-a]*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "[-a]*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "art/one.png",
+"match": true
+},
+{
+"pattern": "[-a]*",
+"path": "art2/two.png",
+"match": true
+},
+{
+"pattern": "[-a]*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "[-a]*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "[-a]*",
+"path": "-a",
+"match": true
+},
+{
+"pattern": "[-a]*",
+"path": "a.b.c",
+"match": true
+},
+{
+"pattern": "a[.]b*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "a[.]b*",
+"path": "a.b.c",
+"match": true
+},
+{
+"pattern": "caf?.txt",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "café.txt",
+"match": true
+},
+{
+"pattern": "caf?.txt",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "?",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "caf?.txt",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "",
+"path": "a/b/c.json",
+"match": false
+},
+{
+"pattern": "",
+"path": "a/b.json",
+"match": false
+},
+{
+"pattern": "",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "",
+"path": "art/one.png",
+"match": false
+},
+{
+"pattern": "",
+"path": "art2/two.png",
+"match": false
+},
+{
+"pattern": "",
+"path": "a\\b.json",
+"match": false
+},
+{
+"pattern": "",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "",
+"path": "?",
+"match": false
+},
+{
+"pattern": "",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "",
+"path": "a.b.c",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "[^a]*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "[^a]*",
+"path": "data/x.parquet",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "data/sub/y.parquet",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "art/one.png",
+"match": true
+},
+{
+"pattern": "[^a]*",
+"path": "art2/two.png",
+"match": true
+},
+{
+"pattern": "[^a]*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "[^a]*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "[^a]*",
+"path": "a.b.c",
+"match": true
+},
+{
+"pattern": "*\\*",
+"path": "config.json",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "model.safetensors",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "a/b/c.json",
+"match": true
+},
+{
+"pattern": "*\\*",
+"path": "a/b.json",
+"match": true
+},
+{
+"pattern": "*\\*",
+"path": "data/x.parquet",
+"match": true
+},
+{
+"pattern": "*\\*",
+"path": "data/sub/y.parquet",
+"match": true
+},
+{
+"pattern": "*\\*",
+"path": ".hidden",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "README.md",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "tok[1].txt",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "weird*name",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "x-y.bin",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "café.txt",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "art/one.png",
+"match": true
+},
+{
+"pattern": "*\\*",
+"path": "art2/two.png",
+"match": true
+},
+{
+"pattern": "*\\*",
+"path": "a\\b.json",
+"match": true
+},
+{
+"pattern": "*\\*",
+"path": "Q.JSON",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "?",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "]x",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "-a",
+"match": false
+},
+{
+"pattern": "*\\*",
+"path": "a.b.c",
+"match": false
+}
+],
+"sizes": [
+{
+"n": 0,
+"s": "0.0"
+},
+{
+"n": 1,
+"s": "1.0"
+},
+{
+"n": 999,
+"s": "999.0"
+},
+{
+"n": 1000,
+"s": "1.0K"
+},
+{
+"n": 1049,
+"s": "1.0K"
+},
+{
+"n": 1050,
+"s": "1.1K"
+},
+{
+"n": 1051,
+"s": "1.1K"
+},
+{
+"n": 1949,
+"s": "1.9K"
+},
+{
+"n": 9999,
+"s": "10.0K"
+},
+{
+"n": 99949,
+"s": "99.9K"
+},
+{
+"n": 99950,
+"s": "100.0K"
+},
+{
+"n": 548105171,
+"s": "548.1M"
+},
+{
+"n": 1000000000000,
+"s": "1.0T"
+},
+{
+"n": 999949999,
+"s": "999.9M"
+},
+{
+"n": 1000000000000000000,
+"s": "1.0E"
+},
+{
+"n": 9000000000000000000,
+"s": "9.0E"
+},
+{
+"n": 123456789012,
+"s": "123.5G"
+}
+]
+}
