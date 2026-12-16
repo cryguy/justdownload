@@ -27,6 +27,10 @@ downloaded them. Your `hf auth login` token just works.
   [releases](https://github.com/cryguy/justdownload/releases). That's all you
   need.
 - **Or use Go:** `go install github.com/cryguy/justdownload/cmd/justdownload@latest`.
+- **Or make it an `hf` command:** `hf extensions install cryguy/hf-justdownload`,
+  then `hf justdownload ...` with the same arguments
+  ([hf-justdownload](https://github.com/cryguy/hf-justdownload)). It needs an
+  `hf` recent enough to have `hf extensions`.
 
 ## ⚙️ How it works
 
